@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "shieldstunner",
+  "version": "${version}",
+  "name": "Shield Stunner",
+  "description": "Customize how long shields stay disabled after a shield-stunning hit.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.kodari.shieldstunner.ShieldStunner"
+    ]
+  },
+  "mixins": [
+    "shieldstunner.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
